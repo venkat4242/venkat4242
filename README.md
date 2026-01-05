@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi 👋 I'm Venkatesh
 
-<!--
-**venkat4242/venkat4242** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech graduate in Electronics and Communication Engineering  
+Fresher | Passionate about coding and problem solving
 
-Here are some ideas to get you started:
+## Technical Skills
+- C Programming
+- Data Structures and Algorithms
+- File Handling
+- Problem Solving
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Data Structures
+- Arrays and Strings
+- Linked Lists (Insertion, Deletion, Searching, Reverse)
+- Stack
+- Queue
+
+## Algorithms
+- Linear Search
+- Binary Search
+- Bubble Sort
+- Selection Sort
+- Quick Sort
+- Basic understanding of Time and Space Complexity
+
+## Projects
+- Address Book Application (C)
+- MP3 Tag Reader and Editor
+- LSB Image Steganography
+- Arbitrary Precision Calculator
+- Inverted Search
+
+## Coding Practice
+- Regular practice on LeetCode
+- Focus on improving logic and coding skills
+
+## Links
+- GitHub: https://github.com/venkat4242
+- LeetCode: https://leetcode.com/u/Venkat5215/
+
