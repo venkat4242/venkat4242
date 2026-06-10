@@ -1,74 +1,86 @@
-💫 About Me
-👨‍💻 Professional Summary
+## 💫 About Me
 
-I am an Embedded Systems enthusiast currently undergoing advanced training at Emertxe Information Technologies, where I have successfully completed multiple hands-on projects in Embedded Systems, Linux System Programming, and Advanced C Programming. I am passionate about firmware development, real-time systems, and automotive embedded technologies, and I am seeking opportunities as an Embedded Software Engineer, Firmware Engineer, or Automotive Embedded Engineer.
+➤ I am an Embedded Systems enthusiast currently undergoing advanced training at Emertxe Information Technologies, where I have successfully completed multiple hands-on projects in Embedded Systems, Linux System Programming, and Advanced C Programming. I am passionate about firmware development, real-time systems, and automotive embedded technologies, and I am seeking opportunities as an Embedded Software Engineer, Firmware Engineer, or Automotive Embedded Engineer.
 
-🛠 Technical Skills
+## 👨‍💻 Professional Summary
 
-Programming Languages
+➜ Currently undergoing Advanced Embedded Systems training at Emertxe Information Technologies.
 
-C Programming
-C++
-Data Structures & Algorithms
+➜ Hands-on experience in Embedded Systems, Linux System Programming, and Advanced C Programming.
 
-Linux & System Programming
+➜ Seeking opportunities as an Embedded Software Engineer, Firmware Engineer, or Automotive Embedded Engineer.
 
-Linux Commands
-System Calls
-Process Management
-Signals
-IPC Mechanisms
+## 🛠 Technical Skills
 
-Embedded Systems
+### 🔹 Programming Languages
 
-PIC18F4580 Microcontroller
-Timers
-Interrupts
-GPIO
-ADC
+• C Programming
+• C++
+• Data Structures & Algorithms
 
-Communication Protocols
+### 🔹 Linux & System Programming
 
-UART
-SPI
-I2C
-CAN Protocol
+• Linux Commands
+• System Calls
+• Process Management
+• Signals
+• IPC Mechanisms
 
-Development Tools
+### 🔹 Embedded Systems
 
-MPLAB X IDE
-GCC
-XC8 Compiler
-GDB
-Makefiles
-Git & GitHub
+• PIC18F4580 Microcontroller
+• Timers
+• Interrupts
+• GPIO
+• ADC
 
-📚 Currently Learning
+### 🔹 Communication Protocols
 
-Qt Framework (GUI Development)
-E-Alarm Project Development
-Advanced Embedded Linux Concepts
+• UART
+• SPI
+• I2C
+• CAN Protocol
 
-🚀 Key Projects
+### 🔹 Development Tools
 
-CAN-Based Automotive Dashboard
-Car Black-Box System
-MiniShell (Linux Shell)
-Custom Memory Allocator
-Image Steganography using LSB Encoding & Decoding
-MP3 Tag Reader & Editor
-Arbitrary Precision Calculator
+• MPLAB X IDE
+• GCC
+• XC8 Compiler
+• GDB
+• Makefiles
+• Git & GitHub
 
-🎯 Career Objective
+## 📚 Currently Learning
 
-To build a successful career in Embedded Systems by applying my knowledge of firmware development, Linux system programming, and real-time embedded applications while continuously learning emerging technologies and contributing to innovative products in the automotive and embedded domains.
+➜ Qt Framework (GUI Development)
+➜ E-Alarm Project Development
+➜ Advanced Embedded Linux Concepts
 
-## Coding Practice
-- Regular practice on LeetCode
-- Focus on improving logic and coding skills
+## 🚀 Key Projects
 
-## Links
-- GitHub: https://github.com/venkat4242
-- LeetCode: https://leetcode.com/u/Venkat5215/
-- Linkdin: www.linkedin.com/in/venkatesh-muraboina
+✔ CAN-Based Automotive Dashboard
+✔ Car Black-Box System
+✔ MiniShell (Linux Shell)
+✔ Custom Memory Allocator
+✔ Image Steganography using LSB Encoding & Decoding
+✔ MP3 Tag Reader & Editor
+✔ Arbitrary Precision Calculator
 
+## 🎯 Career Objective
+
+➜ To build a successful career in Embedded Systems by applying my knowledge of firmware development, Linux system programming, and real-time embedded applications.
+
+## 💻 Coding Practice
+
+➜ Regular practice on LeetCode
+➜ Focus on problem-solving and coding skills
+
+## 🌐 Connect With Me
+
+📧 Email: venkatesmuraboina0042@gmail.com
+
+💼 LinkedIn: http://www.linkedin.com/in/venkatesh-muraboina
+
+🔗 GitHub: github.com/venkat4242
+
+🧩 LeetCode: leetcode.com/u/Venkat5215/
